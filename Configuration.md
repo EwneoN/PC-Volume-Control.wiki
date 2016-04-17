@@ -8,8 +8,10 @@ After you have installed the service you will need to configure it before it wil
 1. UrlUser - The user or group the exposed URL belongs to. Defaults to Everyone. Used in conjunction with AutoCreateUrlReservations.
 1. AutoLog - true or false. Indicates whether or not the service should write sny exceptions to the system event log. If false the service will log exceptions to file instead. Defaults to true.
 1. AuthenticateUser - true or false. Indicates whether or not HTTP requests are to be authenticated. Defaults to false.
-1. Username - The name of the user one must log in as to interact with the service. Defaults to admin.
+1. Username - The name of the user one must log in as to interact with the service. Defaults to admin. 
 1. Password - The password associated with Username. Must be provided when logging on in order to interact with the service. Defaults to password.
+
+**It is strongly recommended that Username and Password values are set to something other than the default if AuthenticateUser is set to true.**
 
 ###Reserving a URL
 If AutoCreateUrlReservations is set to false the URL the service will use needs to be manually reserved. This can be done by using the ActivateUrl.ps1 powershell script or by using netsh http add urlacl.

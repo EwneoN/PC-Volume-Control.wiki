@@ -6,8 +6,8 @@ As this application is a Windows service it will need to be installed in order t
 
 ###Installation.ps1
 This powershell script will run sc create for you. In order for the script to run you will need to provided the following arguments:
-1. serviceName (optional). The name you wish to give the service. If this is not provided it will default to PC Volume Contoller.
-1. displayName (optional). The short name you wish to give the service. If this is not provided it will default to PC Volume Contoller.
-1. user (optional). The domain user you want the service to run under. If this is not provided it will default to Local System user.
-1. password (optional). The password for the provided user.
+serviceName (optional). The name you wish to give the service. Defaults to PC Volume Contoller.
+displayName (optional). The short name you wish to give the service. Defaults to PC Volume Contoller.
+user (optional). The domain user you want the service to run under. Defaults to Local System user.
+password (optional). The password for the provided user.he provided user.
 

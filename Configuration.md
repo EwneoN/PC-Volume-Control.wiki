@@ -1,4 +1,4 @@
-After you have installed the service you will need to configure it before it will run correctly. All configuration for how the service runs is stored in the app.config file (PC-Volume-Controller.exe.config). Every app setting in the config file is optional and has a correlating default value defined as a constant in the Constants.cs file. The app settings in the config file are as folows:
+After you have installed the service you will need to configure it before it will run correctly. All configuration for how the service runs is stored in the app.config file (PC-Volume-Controller.exe.config). Every app setting in the config file is optional and has a correlating default value defined as a constant in the Constants.cs file. The app settings in the config file are as follows:
 
 1. HttpProtocol - Should be either http or https. Defaults to http.
 1. Host - Defaults to localhost.

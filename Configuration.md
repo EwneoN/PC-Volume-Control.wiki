@@ -11,7 +11,7 @@ After you have installed the service you will need to configure it before it wil
 1. Username - The name of the user one must log in as to interact with the service. Defaults to admin. 
 1. Password - The password associated with Username. Must be provided when logging on in order to interact with the service. Defaults to password.
 
-**It is strongly recommended that Username and Password values are set to something other than the default if AuthenticateUser is set to true.**
+**It is strongly recommended that the Username and Password values are set to something other than the default if AuthenticateUser is set to true.**
 
 ###Reserving a URL
 If AutoCreateUrlReservations is set to false the URL the service will use needs to be manually reserved. This can be done by using the ActivateUrl.ps1 powershell script or by using netsh http add urlacl.
